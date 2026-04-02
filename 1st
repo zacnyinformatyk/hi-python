@@ -1,0 +1,6 @@
+# no to próbujemy GitHuba :)
+
+print("no siema mardeczko")
+print("i naura :P")
+
+input("\n\nAby zakończyć program, naciśnij klawisz Enter")
